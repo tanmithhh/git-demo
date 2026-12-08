@@ -1,6 +1,6 @@
 this is my first version.
- HEAD
+ HEAD.
 I like it.
 
 I am very excited.
- feature-branch
+ feature-branch.
